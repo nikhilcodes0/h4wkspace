@@ -14,7 +14,7 @@ module.exports = {
 		{
 			name: "tunnel",
 			script: "cloudflared",
-			args: "tunnel run --token YOUR_TOKEN_HERE"
+			args: "tunnel --protocol httop2 run --token YOUR_TOKEN_HERE"
 		}
 	]
 }
